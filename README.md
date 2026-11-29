@@ -1,7 +1,3 @@
-> [!NOTE]
-> **已迁移 · Moved:** 本仓库已合并到 [`video-game-research/doa2u-save-transfer`](https://github.com/760194962/video-game-research/tree/main/doa2u-save-transfer)（含完整提交历史），之后的更新都在那里进行；本仓库已归档，Releases 仍可在此下载。
-> This repository has been merged into [`video-game-research/doa2u-save-transfer`](https://github.com/760194962/video-game-research/tree/main/doa2u-save-transfer) with its full history. Further updates happen there; this repository is archived, and its Releases remain available here.
-
 # DOA2U Save Transfer
 
 在不同主机之间迁移 **Dead or Alive Ultimate**（原版 Xbox，TitleID `54430006`）的档案存档 `ups.dat`。
